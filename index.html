@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Core - Endless Ascension</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-ui">
+        <div id="score-container">
+            <div id="score">0</div>
+            <div id="level-label">CORE LEVEL 1</div>
+        </div>
+        <div id="health-container">s
+            <div id="health-bar-bg">
+                <div id="health-bar-fill"></div>
+            </div>
+            <div id="health-text">100%</div>
+        </div>
+        <div id="start-screen">
+            <h1>NEON CORE</h1>
+            <p>Move mouse to control core</p>
+            <p>Collect orbs to power up</p>
+            <p>Avoid dark matter to survive</p>
+            <button id="start-btn">IGNITE</button>
+        </div>
+        <div id="game-over-screen" class="hidden">
+            <h2>EXTINGUISHED</h2>
+            <p id="final-score">Score: 0</p>
+            <button id="restart-btn">REIGNITE</button>
+        </div>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="game.js"></script>
+</body>
+</html>
